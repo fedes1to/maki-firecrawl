@@ -1,7 +1,7 @@
 -- Firecrawl-backed web_search + web_fetch tools.
 -- Modeled on the official @firecrawl/dsh-firecrawl integration.
 -- Reads FIRECRAWL_BASE_URL and FIRECRAWL_API_KEY from the environment
--- (set in ~/.zshrc; defaults to the public Firecrawl API).
+-- (defaults to the public Firecrawl API).
 
 local DEFAULT_BASE = "https://api.firecrawl.dev/v2"
 
