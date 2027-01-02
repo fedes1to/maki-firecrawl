@@ -4,7 +4,13 @@ Maki plugin providing `web_search` and `web_fetch` tools backed by Firecrawl.
 
 ## Install
 
-Copy `firecrawl.lua` into `~/.config/maki/lua/` and add `require("firecrawl")` to `~/.config/maki/init.lua`.
+Add to `~/.config/maki/init.lua`:
+
+```lua
+maki.pack.add({
+  "https://github.com/fedes1to/maki-firecrawl",
+})
+```
 
 ## Configuration
 
